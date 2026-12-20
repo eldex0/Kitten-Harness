@@ -1,0 +1,12 @@
+[package]
+name = "kitten-context"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+kitten-tokenizer.workspace = true
+kitten-code-tools.workspace = true
+ignore.workspace = true
+

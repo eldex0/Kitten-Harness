@@ -1,0 +1,12 @@
+[package]
+name = "kitten-inference"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+kitten-model.workspace = true
+kitten-tokenizer.workspace = true
+anyhow.workspace = true
+burn.workspace = true
+

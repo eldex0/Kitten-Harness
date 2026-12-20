@@ -1,0 +1,44 @@
+{
+  "tasks": 3,
+  "compiled": 0,
+  "passed": 0,
+  "fixes": 2,
+  "correct_fixes": 0,
+  "tokens": 265,
+  "tokens_per_success": null,
+  "outputs": [
+    {
+      "compiled": false,
+      "name": "next",
+      "output": " x + x }",
+      "passed": false,
+      "tokens": 27
+    },
+    {
+      "compiled": false,
+      "name": "twice",
+      "output": " x + x }",
+      "passed": false,
+      "tokens": 29
+    },
+    {
+      "compiled": false,
+      "name": "product",
+      "output": " x + x }",
+      "passed": false,
+      "tokens": 37
+    },
+    {
+      "exact": false,
+      "fix": "sub",
+      "output": "Ce reooe\nadd(a b bsssssooe) -> somooe\n: u32) -> i32):\n    return u32;",
+      "tokens": 86
+    },
+    {
+      "exact": false,
+      "fix": "mul",
+      "output": "Ce feoeooe reooe se reooe reoreooe) -> i32 { a i32) -> i32, ",
+      "tokens": 86
+    }
+  ]
+}

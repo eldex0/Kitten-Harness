@@ -1,0 +1,11 @@
+/target/
+/dist/
+/Kitten Harness.exe
+/kitten.exe
+/runs/
+/data/private/
+.env
+*.safetensors
+*.mpk
+*.log
+

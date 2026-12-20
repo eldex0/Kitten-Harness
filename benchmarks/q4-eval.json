@@ -1,0 +1,44 @@
+{
+  "tasks": 3,
+  "compiled": 0,
+  "passed": 0,
+  "fixes": 2,
+  "correct_fixes": 0,
+  "tokens": 198,
+  "tokens_per_success": null,
+  "outputs": [
+    {
+      "compiled": false,
+      "name": "next",
+      "output": " n 1 n }",
+      "passed": false,
+      "tokens": 28
+    },
+    {
+      "compiled": false,
+      "name": "twice",
+      "output": " n n de }",
+      "passed": false,
+      "tokens": 29
+    },
+    {
+      "compiled": false,
+      "name": "product",
+      "output": " a + b - | a }",
+      "passed": false,
+      "tokens": 43
+    },
+    {
+      "exact": false,
+      "fix": "sub",
+      "output": ") { a - a a - b",
+      "tokens": 49
+    },
+    {
+      "exact": false,
+      "fix": "mul",
+      "output": "- a - b\n+ a * b",
+      "tokens": 49
+    }
+  ]
+}

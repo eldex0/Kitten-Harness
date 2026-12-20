@@ -1,0 +1,44 @@
+{
+  "tasks": 3,
+  "compiled": 0,
+  "passed": 0,
+  "fixes": 2,
+  "correct_fixes": 0,
+  "tokens": 217,
+  "tokens_per_success": null,
+  "outputs": [
+    {
+      "compiled": false,
+      "name": "next",
+      "output": " n n 1 }",
+      "passed": false,
+      "tokens": 28
+    },
+    {
+      "compiled": false,
+      "name": "twice",
+      "output": " n n n - un ret�) -> retju\na unudi\n- reion.",
+      "passed": false,
+      "tokens": 56
+    },
+    {
+      "compiled": false,
+      "name": "product",
+      "output": " x * b",
+      "passed": false,
+      "tokens": 35
+    },
+    {
+      "exact": false,
+      "fix": "sub",
+      "output": "- a * b\n+ a - b",
+      "tokens": 49
+    },
+    {
+      "exact": false,
+      "fix": "mul",
+      "output": "- a * b\n+ a - b",
+      "tokens": 49
+    }
+  ]
+}

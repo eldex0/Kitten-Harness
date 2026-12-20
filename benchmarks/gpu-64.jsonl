@@ -1,0 +1,3 @@
+{"cached":false,"cuda":true,"generated":12,"prompt_tokens":64,"repeats":3,"same_as_reference":true,"tokens_s":98.48586194416016,"ttft_ms":9.812133333333334}
+{"cached":true,"cuda":true,"generated":12,"prompt_tokens":64,"repeats":3,"same_as_reference":true,"tokens_s":77.26608551123536,"ttft_ms":11.7151}
+{"gpu_global_peak_mib":575,"peak_rss_bytes":260182016}

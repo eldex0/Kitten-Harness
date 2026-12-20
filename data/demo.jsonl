@@ -1,0 +1,49 @@
+{"source":"kitten-demo-1","license":"CC0-1.0","text":"fn add(a: i32, b: i32) -> i32 { a + b }","split":"train"}
+{"source":"kitten-demo-2","license":"CC0-1.0","text":"def add(a, b):\n    return a + b\n","split":"train"}
+{"source":"kitten-demo-3","license":"CC0-1.0","text":"function add(a: number, b: number): number { return a + b; }","split":"train"}
+{"source":"kitten-demo-4","license":"CC0-1.0","text":"int add(int a, int b) { return a + b; }","split":"train"}
+{"source":"kitten-demo-5","license":"CC0-1.0","text":"fn sub(a: i32, b: i32) -> i32 { a - b }","split":"train"}
+{"source":"kitten-demo-6","license":"CC0-1.0","text":"def sub(a, b):\n    return a - b\n","split":"train"}
+{"source":"kitten-demo-7","license":"CC0-1.0","text":"function sub(a: number, b: number): number { return a - b; }","split":"train"}
+{"source":"kitten-demo-8","license":"CC0-1.0","text":"int sub(int a, int b) { return a - b; }","split":"train"}
+{"source":"kitten-demo-9","license":"CC0-1.0","text":"fn mul(a: i32, b: i32) -> i32 { a * b }","split":"train"}
+{"source":"kitten-demo-10","license":"CC0-1.0","text":"def mul(a, b):\n    return a * b\n","split":"train"}
+{"source":"kitten-demo-11","license":"CC0-1.0","text":"function mul(a: number, b: number): number { return a * b; }","split":"train"}
+{"source":"kitten-demo-12","license":"CC0-1.0","text":"int mul(int a, int b) { return a * b; }","split":"train"}
+{"source":"kitten-demo-13","license":"CC0-1.0","text":"fn bit_and(a: i32, b: i32) -> i32 { a & b }","split":"train"}
+{"source":"kitten-demo-14","license":"CC0-1.0","text":"def bit_and(a, b):\n    return a & b\n","split":"train"}
+{"source":"kitten-demo-15","license":"CC0-1.0","text":"function bit_and(a: number, b: number): number { return a & b; }","split":"train"}
+{"source":"kitten-demo-16","license":"CC0-1.0","text":"int bit_and(int a, int b) { return a & b; }","split":"train"}
+{"source":"kitten-demo-17","license":"CC0-1.0","text":"fn bit_or(a: i32, b: i32) -> i32 { a | b }","split":"train"}
+{"source":"kitten-demo-18","license":"CC0-1.0","text":"def bit_or(a, b):\n    return a | b\n","split":"train"}
+{"source":"kitten-demo-19","license":"CC0-1.0","text":"function bit_or(a: number, b: number): number { return a | b; }","split":"train"}
+{"source":"kitten-demo-20","license":"CC0-1.0","text":"int bit_or(int a, int b) { return a | b; }","split":"train"}
+{"source":"kitten-demo-21","license":"CC0-1.0","text":"fn bit_xor(a: i32, b: i32) -> i32 { a ^ b }","split":"train"}
+{"source":"kitten-demo-22","license":"CC0-1.0","text":"def bit_xor(a, b):\n    return a ^ b\n","split":"train"}
+{"source":"kitten-demo-23","license":"CC0-1.0","text":"function bit_xor(a: number, b: number): number { return a ^ b; }","split":"train"}
+{"source":"kitten-demo-24","license":"CC0-1.0","text":"int bit_xor(int a, int b) { return a ^ b; }","split":"train"}
+{"source":"kitten-demo-25","license":"CC0-1.0","text":"fn double(x: i32) -> i32 { x + x }","split":"train"}
+{"source":"kitten-demo-26","license":"CC0-1.0","text":"fn square(x: i32) -> i32 { x * x }","split":"train"}
+{"source":"kitten-demo-27","license":"CC0-1.0","text":"fn negate(x: i32) -> i32 { -x }","split":"train"}
+{"source":"kitten-demo-28","license":"CC0-1.0","text":"fn is_even(x: u32) -> bool { x % 2 == 0 }","split":"train"}
+{"source":"kitten-demo-29","license":"CC0-1.0","text":"fn abs_diff(x: u32, y: u32) -> u32 { x.abs_diff(y) }","split":"train"}
+{"source":"kitten-demo-30","license":"CC0-1.0","text":"fn first(s: &str) -> Option<char> { s.chars().next() }","split":"train"}
+{"source":"kitten-demo-31","license":"CC0-1.0","text":"fn inc(x: i32) -> i32 { x + 1 }","split":"train"}
+{"source":"kitten-demo-32","license":"CC0-1.0","text":"fn dec(x: i32) -> i32 { x - 1 }","split":"train"}
+{"source":"kitten-demo-33","license":"CC0-1.0","text":"function double(x) { return x + x; }","split":"train"}
+{"source":"kitten-demo-34","license":"CC0-1.0","text":"template<class T> T square(T x) { return x * x; }","split":"train"}
+{"source":"kitten-demo-35","license":"CC0-1.0","text":"add x0, x0, x1\nret\n","split":"train"}
+{"source":"kitten-demo-36","license":"CC0-1.0","text":"mov rax, rdi\nadd rax, rsi\nret\n","split":"train"}
+{"source":"kitten-demo-37","license":"CC0-1.0","text":"En Rust, une fonction renvoie la valeur de sa dernière expression.","split":"train"}
+{"source":"kitten-demo-38","license":"CC0-1.0","text":"Une somme additionne deux nombres. Une différence les soustrait.","split":"train"}
+{"source":"kitten-demo-39","license":"CC0-1.0","text":"Cette fonction renvoie le double de x.","instruction":"Explique\nfn double(x: i32) -> i32 { x + x }","split":"train"}
+{"source":"kitten-demo-40","license":"CC0-1.0","text":"- a - b\n+ a + b","instruction":"Corrige\nfn add(a: i32, b: i32) -> i32 { a - b }","split":"train"}
+{"source":"kitten-demo-41","license":"CC0-1.0","text":"fn square(x: i32) -> i32 { x * x }","instruction":"Écris une fonction Rust qui calcule le carré de x.","split":"train"}
+{"source":"kitten-demo-42","license":"CC0-1.0","text":"Bonjour !","instruction":"Bonjour","split":"train"}
+{"source":"kitten-demo-43","license":"CC0-1.0","text":"Ajoute 1 à x.","instruction":"Explique\nfn inc(x: i32) -> i32 { x + 1 }","split":"train"}
+{"source":"kitten-demo-44","license":"CC0-1.0","text":"fn triple(x: i32) -> i32 { x * 3 }","split":"validation"}
+{"source":"kitten-demo-45","license":"CC0-1.0","text":"def square(x):\n    return x * x\n","split":"validation"}
+{"source":"kitten-demo-46","license":"CC0-1.0","text":"function dec(x) { return x - 1; }","split":"validation"}
+{"source":"kitten-demo-47","license":"CC0-1.0","text":"fn next(n: i32) -> i32 { n + 1 }","split":"test"}
+{"source":"kitten-demo-48","license":"CC0-1.0","text":"fn twice(n: i32) -> i32 { n + n }","split":"test"}
+{"source":"kitten-demo-49","license":"CC0-1.0","text":"fn product(a: i32, b: i32) -> i32 { a * b }","split":"test"}

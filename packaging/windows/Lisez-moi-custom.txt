@@ -1,0 +1,15 @@
+KITTEN HARNESS 1.0.0
+KittenCode · Windows x64
+
+Lancer
+L’installateur et le désinstallateur proposent 20 langues. Le choix sert de langue de départ à une nouvelle installation de Kitten Harness. Une réinstallation conserve les réglages existants.
+
+Ouvre Kitten Harness depuis le menu Démarrer. Les démonstrations dialogue-fr et documents sont fournies. Dans Connexions, ajoute un modèle tiers via Ollama, LM Studio ou une API. Les modèles tiers et leurs clés dépendent des services que tu configures.
+
+Données
+L’installation pour ton compte se trouve dans le dossier Kitten Harness Desktop de LocalAppData\Programs. Les discussions, les préférences et les modèles personnels sont dans runs. Une installation MSI antérieure utilise son propre dossier. Ses fichiers personnels ne sont ni déplacés ni supprimés par cet installateur.
+
+Entretien
+Relance le programme d’installation pour réparer les fichiers manquants. Désinstalle depuis Applications installées dans Windows. Les fichiers personnels et les fichiers modifiés sont conservés. Une copie du programme de maintenance reste dans LocalAppData\KittenCode\Kitten Harness Setup.
+
+Les notices logicielles sont dans Notices.txt. L’installateur et les exécutables ne sont pas signés.

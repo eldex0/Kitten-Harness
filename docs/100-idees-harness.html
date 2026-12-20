@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kitten Harness · 100 idées</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#f5f4ff;background:radial-gradient(ellipse at 10% 0,#30234c,transparent 35rem),#10121f;font:16px/1.5 "Segoe UI",sans-serif;color-scheme:dark}main{max-width:1080px;margin:auto;padding:36px 5% 90px}
+header{display:flex;align-items:center;gap:12px;color:#c5b5ff;font-size:.81rem;font-weight:700;letter-spacing:2px}header b{color:#86eccf;margin-left:auto;letter-spacing:0}
+h1{font-size:clamp(2rem,5vw,3.8rem);line-height:1.04;letter-spacing:-.04em;margin:36px 0 16px}p,small{color:#c3c4d9}p{max-width:72ch;margin:0 0 26px}
+nav{display:flex;flex-wrap:wrap;gap:8px;position:sticky;top:0;background:#191a2dfc;border:1px solid #393a52;border-radius:16px;padding:12px;z-index:1}
+input,select,button{accent-color:#92efce;color:inherit;font:inherit;background:#101120;border:1px solid #474863;border-radius:10px;max-width:100%;padding:9px 12px;min-width:0}input[type=search]{flex:1 1 200px}select{flex:1 1 220px}button{cursor:pointer;background:#302949;font-weight:600}button[aria-pressed=true]{color:#141324;background:#92efce}
+:focus-visible{outline:3px solid #a48aff;outline-offset:2px}#status{display:block;color:#a6f0de;font-size:.9rem;padding:1px 5px;width:100%}
+h2{font-size:1.25rem;margin:36px 0 14px;letter-spacing:-.02em}h2 span{font-size:.77rem;background:#3a315a;color:#d7caff;border-radius:6px;vertical-align:middle;padding:4px 8px;margin-right:10px}
+label{display:flex;align-items:flex-start;gap:14px;cursor:pointer;padding:16px;border:1px solid #303149;border-radius:14px;background:#1a1b2c;margin:8px 0}label:hover{border-color:#a48aff}label:has(:checked){background:#162e32;border-color:#48867d}
+input[type=checkbox]{flex-shrink:0;width:19px;height:19px;margin:3px 0}i{font:14px/24px Consolas,monospace;color:#c1afff}strong{display:block}small{display:block;font-size:.95rem;margin-top:3px}footer{margin-top:32px;color:#b8bad2;font-size:.9rem}[hidden]{display:none}
+@media(max-width:600px){nav{position:static}label{gap:8px;padding:12px}button{flex:auto}}
+@media print{body{background:white}body,header,header b,small,p,footer,i,h2 span{color:black}nav{display:none}label{break-inside:avoid}h2{break-after:avoid}}
+</style></head>
+<body><main>
+<header><svg width="35" height="35" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#bba9ff"/><path d="M6 9l8 5h8l8-5v12q0 8-12 8T6 21Z" fill="#161629"/><path d="M15 18l-4 3 4 2m6-5 4 3-4 2" fill="none" stroke="#92efce" stroke-width="2"/></svg> KITTEN HARNESS <b>Version 1.3.0</b></header>
+<h1>100 idées pour le Harness</h1>
+<p>20 idées intégrées, 80 à explorer. La suite commence au numéro 021. Coche les idées qui t’intéressent, puis exporte ta sélection pour préparer la suite.</p>
+<nav aria-label="Filtrer et exporter">
+<input type="search" id="query" placeholder="Rechercher une idée…" aria-label="Rechercher une idée">
+<select id="theme" aria-label="Choisir un thème"><option value="">Tous les thèmes</option>
+<option value="0">Intégrées dans la 1.2.0</option>
+<option value="1">Discussion et rédaction · 1.3.0</option>
+<option value="2">Historique et organisation</option>
+<option value="3">Atelier de code</option>
+<option value="4">Préparation des données</option>
+<option value="5">Pilotage des entraînements</option>
+<option value="6">Mesures et performances</option>
+<option value="7">Bibliothèque de modèles</option>
+<option value="8">Évaluation et qualité</option>
+<option value="9">Interface, confidentialité et maintenance</option>
+</select>
+<button id="only" aria-pressed="false">Ma sélection</button>
+<button id="save">Exporter (.md)</button>
+<output id="status" aria-live="polite"></output>
+</nav>
+<section data-group="0"><h2><span>01</span>Intégrées dans la 1.2.0</h2>
+<label><input type="checkbox" value="1"><i>001</i><span><strong>Afficher les capacités du modèle actif</strong><small>Montrer deux exemples adaptés et une limite concrète avant la première demande. Pour dialogue-fr, préciser qu’il reconnaît quelques échanges courts et ne sait pas écrire un poème de façon fiable.</small></span></label>
+<label><input type="checkbox" value="2"><i>002</i><span><strong>Modifier et renvoyer une demande</strong><small>Corriger une consigne passée et conserver les deux versions de la discussion.</small></span></label>
+<label><input type="checkbox" value="3"><i>003</i><span><strong>Rechercher dans les messages</strong><small>Retrouver une phrase dans les questions et les réponses, avec un extrait et un lien vers le passage.</small></span></label>
+<label><input type="checkbox" value="4"><i>004</i><span><strong>Prévisualiser un fichier JSONL</strong><small>Afficher dix exemples lisibles, avec l’instruction, la réponse et la répartition des données avant de lancer un calcul.</small></span></label>
+<label><input type="checkbox" value="5"><i>005</i><span><strong>Vérifier le poste avant un entraînement</strong><small>Tester le moteur, le périphérique choisi, le dossier de sortie et l’espace disque. Expliquer comment résoudre chaque échec.</small></span></label>
+<label><input type="checkbox" value="6"><i>006</i><span><strong>Estimer l’heure de fin</strong><small>Recalculer une fourchette après les premiers pas, en tenant compte des pauses de sauvegarde.</small></span></label>
+<label><input type="checkbox" value="7"><i>007</i><span><strong>Suggérer quand arrêter</strong><small>Signaler que la validation ne progresse plus après plusieurs mesures. Montrer les valeurs et laisser le choix de continuer ou de sauvegarder.</small></span></label>
+<label><input type="checkbox" value="8"><i>008</i><span><strong>Comparer deux sauvegardes</strong><small>Envoyer les mêmes demandes aux deux modèles à tour de rôle et afficher leurs réponses côte à côte.</small></span></label>
+<label><input type="checkbox" value="9"><i>009</i><span><strong>Restaurer une discussion supprimée</strong><small>Conserver temporairement les discussions dans une corbeille locale, avec une commande de suppression définitive.</small></span></label>
+<label><input type="checkbox" value="10"><i>010</i><span><strong>Mémoriser la disposition des fenêtres</strong><small>Restaurer la taille, la position et la largeur des panneaux. Recentrer la fenêtre si un écran a été débranché.</small></span></label>
+</section>
+<section data-group="1"><h2><span>02</span>Discussion et rédaction · Intégrées dans la 1.3.0</h2>
+<label><input type="checkbox" value="11"><i>011</i><span><strong>Interrompre une réponse</strong><small>Arrêter la génération en cours sans fermer la discussion ni perdre la demande.</small></span></label>
+<label><input type="checkbox" value="12"><i>012</i><span><strong>Afficher la réponse progressivement</strong><small>Faire apparaître les mots à mesure que le moteur les produit, avec un indicateur quand le calcul démarre.</small></span></label>
+<label><input type="checkbox" value="13"><i>013</i><span><strong>Prévenir quand le contexte déborde</strong><small>Surligner les anciens messages qui sortiront du contexte si la demande est envoyée.</small></span></label>
+<label><input type="checkbox" value="14"><i>014</i><span><strong>Préparer un brouillon par discussion</strong><small>Retrouver le texte non envoyé après un changement d’onglet, avec conservation sur disque facultative.</small></span></label>
+<label><input type="checkbox" value="15"><i>015</i><span><strong>Créer une bibliothèque de consignes</strong><small>Enregistrer ses demandes récurrentes avec des champs à remplir, par exemple le langage et le nom de la fonction.</small></span></label>
+<label><input type="checkbox" value="16"><i>016</i><span><strong>Joindre un extrait de fichier</strong><small>Choisir les lignes d’un fichier texte local et vérifier le contenu exact qui sera transmis.</small></span></label>
+<label><input type="checkbox" value="17"><i>017</i><span><strong>Citer une réponse</strong><small>Insérer uniquement le passage sélectionné dans la prochaine question.</small></span></label>
+<label><input type="checkbox" value="18"><i>018</i><span><strong>Essayer une autre sauvegarde en cours de discussion</strong><small>Ouvrir une copie avec le nouveau modèle et indiquer les messages repris.</small></span></label>
+<label><input type="checkbox" value="19"><i>019</i><span><strong>Afficher les blocs de code en couleur</strong><small>Détecter le langage annoncé et proposer un bouton de copie par bloc.</small></span></label>
+<label><input type="checkbox" value="20"><i>020</i><span><strong>Signaler une réponse tronquée</strong><small>Expliquer qu’une génération a atteint la limite de tokens et proposer de réessayer avec une limite adaptée.</small></span></label>
+</section>
+<section data-group="2"><h2><span>03</span>Historique et organisation</h2>
+<label><input type="checkbox" value="21"><i>021</i><span><strong>Renommer une discussion</strong><small>Remplacer le titre automatique sans toucher au premier message.</small></span></label>
+<label><input type="checkbox" value="22"><i>022</i><span><strong>Épingler une discussion</strong><small>Garder les échanges importants en haut de la liste même après de nouvelles conversations.</small></span></label>
+<label><input type="checkbox" value="23"><i>023</i><span><strong>Créer des dossiers de travail</strong><small>Séparer les essais Rust, les dialogues et les évaluations avec un modèle préféré par dossier.</small></span></label>
+<label><input type="checkbox" value="24"><i>024</i><span><strong>Ajouter des étiquettes</strong><small>Filtrer les conversations par plusieurs mots-clés, comme « à vérifier » et « exemple réussi ».</small></span></label>
+<label><input type="checkbox" value="25"><i>025</i><span><strong>Archiver les anciennes discussions</strong><small>Alléger la liste principale en gardant les échanges accessibles depuis la recherche.</small></span></label>
+<label><input type="checkbox" value="26"><i>026</i><span><strong>Mettre un message en favori</strong><small>Regrouper les réponses utiles dans une vue qui permet de retrouver leur contexte.</small></span></label>
+<label><input type="checkbox" value="27"><i>027</i><span><strong>Parcourir les variantes d’un échange</strong><small>Afficher les différentes branches créées par les modifications et revenir à une version précédente.</small></span></label>
+<label><input type="checkbox" value="28"><i>028</i><span><strong>Exporter une sélection en Markdown</strong><small>Choisir les messages à conserver et préserver les blocs de code dans un fichier .md.</small></span></label>
+<label><input type="checkbox" value="29"><i>029</i><span><strong>Transférer des discussions entre deux PC</strong><small>Créer une archive importable avec les titres et les références des modèles, puis prévisualiser les doublons à l’arrivée.</small></span></label>
+<label><input type="checkbox" value="30"><i>030</i><span><strong>Retrouver un modèle déplacé</strong><small>Réassocier une conversation en lecture seule à sa sauvegarde après vérification de son empreinte.</small></span></label>
+</section>
+<section data-group="3"><h2><span>04</span>Atelier de code</h2>
+<label><input type="checkbox" value="31"><i>031</i><span><strong>Ouvrir un dossier de projet en lecture seule</strong><small>Parcourir son arborescence en excluant les dépendances, les fichiers secrets et les répertoires de compilation.</small></span></label>
+<label><input type="checkbox" value="32"><i>032</i><span><strong>Rechercher un symbole dans le projet</strong><small>Repérer les définitions et les usages d’une fonction Rust avant de sélectionner un extrait.</small></span></label>
+<label><input type="checkbox" value="33"><i>033</i><span><strong>Afficher les numéros de ligne</strong><small>Permettre de désigner précisément la partie du code à corriger ou à expliquer.</small></span></label>
+<label><input type="checkbox" value="34"><i>034</i><span><strong>Comparer une correction à l’original</strong><small>Montrer les suppressions et les ajouts ligne par ligne avant toute modification.</small></span></label>
+<label><input type="checkbox" value="35"><i>035</i><span><strong>Appliquer les changements choisis</strong><small>Valider chaque bloc et refuser l’écriture si le fichier a changé depuis la comparaison.</small></span></label>
+<label><input type="checkbox" value="36"><i>036</i><span><strong>Annuler une modification de code</strong><small>Garder une copie locale du fichier avant modification et vérifier les changements ultérieurs avant restauration.</small></span></label>
+<label><input type="checkbox" value="37"><i>037</i><span><strong>Formater un extrait Rust</strong><small>Prévisualiser le résultat de rustfmt sur une copie temporaire de l’extrait.</small></span></label>
+<label><input type="checkbox" value="38"><i>038</i><span><strong>Afficher les diagnostics du compilateur</strong><small>Relier chaque erreur à la ligne concernée dans l’éditeur intégré.</small></span></label>
+<label><input type="checkbox" value="39"><i>039</i><span><strong>Lancer les tests d’un projet approuvé</strong><small>Afficher la commande, le dossier et les risques d’exécution avant confirmation, puis séparer les succès des échecs.</small></span></label>
+<label><input type="checkbox" value="40"><i>040</i><span><strong>Préparer un résumé des modifications Git</strong><small>Lister les fichiers modifiés et proposer une sélection de différences à joindre à une demande, sans créer de commit.</small></span></label>
+</section>
+<section data-group="4"><h2><span>05</span>Préparation des données</h2>
+<label><input type="checkbox" value="41"><i>041</i><span><strong>Créer un corpus par formulaire</strong><small>Saisir une instruction, une réponse, une source et une licence sans écrire de JSON à la main.</small></span></label>
+<label><input type="checkbox" value="42"><i>042</i><span><strong>Importer un tableau CSV</strong><small>Associer les colonnes aux champs attendus et prévisualiser les caractères accentués.</small></span></label>
+<label><input type="checkbox" value="43"><i>043</i><span><strong>Localiser les lignes invalides</strong><small>Afficher le numéro de ligne, le champ fautif et une proposition de correction avant export.</small></span></label>
+<label><input type="checkbox" value="44"><i>044</i><span><strong>Repérer les quasi-doublons</strong><small>Regrouper les exemples très proches et laisser choisir lesquels garder.</small></span></label>
+<label><input type="checkbox" value="45"><i>045</i><span><strong>Détecter les fuites entre partitions</strong><small>Signaler les variantes d’un même exemple ou les fichiers d’un même projet dispersés entre entraînement, validation et test.</small></span></label>
+<label><input type="checkbox" value="46"><i>046</i><span><strong>Répartir les exemples par groupe</strong><small>Générer les trois partitions de façon reproductible en gardant ensemble les exemples d’une même source.</small></span></label>
+<label><input type="checkbox" value="47"><i>047</i><span><strong>Visualiser les longueurs en tokens</strong><small>Tracer la distribution et lister les exemples qui dépassent la séquence choisie.</small></span></label>
+<label><input type="checkbox" value="48"><i>048</i><span><strong>Repérer les données sensibles</strong><small>Proposer de masquer les adresses, identifiants et clés probables dans une copie à vérifier.</small></span></label>
+<label><input type="checkbox" value="49"><i>049</i><span><strong>Documenter la provenance du corpus</strong><small>Regrouper auteurs, licences, révisions et autorisations, puis exporter une fiche avec le jeu de données.</small></span></label>
+<label><input type="checkbox" value="50"><i>050</i><span><strong>Versionner les corpus</strong><small>Comparer deux versions et retrouver les exemples ajoutés, retirés ou modifiés depuis une session.</small></span></label>
+</section>
+<section data-group="5"><h2><span>06</span>Pilotage des entraînements</h2>
+<label><input type="checkbox" value="51"><i>051</i><span><strong>Enregistrer des profils d’entraînement</strong><small>Réutiliser les réglages d’un essai court, d’une phase dialogue ou d’un entraînement de nuit.</small></span></label>
+<label><input type="checkbox" value="52"><i>052</i><span><strong>Proposer un essai de quelques pas</strong><small>Vérifier le chargement, le calcul et la sauvegarde dans un dossier temporaire avant une longue session.</small></span></label>
+<label><input type="checkbox" value="53"><i>053</i><span><strong>Estimer la mémoire nécessaire</strong><small>Afficher une estimation de la RAM ou de la VRAM selon le modèle, le lot et la séquence, avec une marge d’incertitude.</small></span></label>
+<label><input type="checkbox" value="54"><i>054</i><span><strong>Mettre les sessions en file d’attente</strong><small>Enchaîner plusieurs configurations sans lancer deux calculs simultanés sur le même GPU.</small></span></label>
+<label><input type="checkbox" value="55"><i>055</i><span><strong>Programmer un démarrage</strong><small>Choisir une heure de lancement et signaler si le PC doit rester éveillé et le Harness ouvert.</small></span></label>
+<label><input type="checkbox" value="56"><i>056</i><span><strong>Mettre en pause après sauvegarde</strong><small>Libérer les ressources au prochain point de reprise et proposer de repartir du même état.</small></span></label>
+<label><input type="checkbox" value="57"><i>057</i><span><strong>Définir un arrêt automatique sur validation</strong><small>Choisir le nombre de mesures sans progrès et le gain minimal requis, avec sauvegarde avant arrêt.</small></span></label>
+<label><input type="checkbox" value="58"><i>058</i><span><strong>Limiter la durée d’un calcul</strong><small>Fixer une heure limite et réserver du temps pour écrire la dernière sauvegarde.</small></span></label>
+<label><input type="checkbox" value="59"><i>059</i><span><strong>Récupérer une session interrompue</strong><small>Au démarrage, repérer un arrêt inattendu et proposer la dernière sauvegarde complète vérifiée.</small></span></label>
+<label><input type="checkbox" value="60"><i>060</i><span><strong>Recevoir une notification Windows</strong><small>Prévenir en fin de session, sur erreur ou quand une décision est attendue, sans afficher de texte privé.</small></span></label>
+</section>
+<section data-group="6"><h2><span>07</span>Mesures et performances</h2>
+<label><input type="checkbox" value="61"><i>061</i><span><strong>Suivre les ressources en direct</strong><small>Afficher CPU, RAM, GPU et VRAM disponibles pendant le calcul, en marquant les mesures indisponibles.</small></span></label>
+<label><input type="checkbox" value="62"><i>062</i><span><strong>Superposer plusieurs courbes</strong><small>Comparer les sessions sur une même échelle de temps ou de pas.</small></span></label>
+<label><input type="checkbox" value="63"><i>063</i><span><strong>Zoomer sur une portion du graphique</strong><small>Examiner une hausse brutale de perte et revenir à la vue complète en un clic.</small></span></label>
+<label><input type="checkbox" value="64"><i>064</i><span><strong>Annoter les événements</strong><small>Marquer les sauvegardes, reprises et changements de phase sur le graphique.</small></span></label>
+<label><input type="checkbox" value="65"><i>065</i><span><strong>Mesurer le coût des sauvegardes</strong><small>Afficher leur durée moyenne et la part du temps passée à écrire sur le disque.</small></span></label>
+<label><input type="checkbox" value="66"><i>066</i><span><strong>Historiser le débit</strong><small>Tracer les tokens par seconde sur une fenêtre glissante pour repérer les ralentissements.</small></span></label>
+<label><input type="checkbox" value="67"><i>067</i><span><strong>Détecter les valeurs anormales</strong><small>Signaler les pertes non finies ou les mesures qui cessent d’arriver, avec accès au dernier journal.</small></span></label>
+<label><input type="checkbox" value="68"><i>068</i><span><strong>Exporter les mesures en CSV</strong><small>Choisir les colonnes et la plage de pas à analyser dans un tableur.</small></span></label>
+<label><input type="checkbox" value="69"><i>069</i><span><strong>Comparer CPU et CUDA sur ce PC</strong><small>Exécuter le même essai court sur chaque périphérique disponible et séparer le démarrage du calcul continu.</small></span></label>
+<label><input type="checkbox" value="70"><i>070</i><span><strong>Mesurer la latence des réponses</strong><small>Distinguer le temps de chargement, le délai avant le premier token et la durée totale.</small></span></label>
+</section>
+<section data-group="7"><h2><span>08</span>Bibliothèque de modèles</h2>
+<label><input type="checkbox" value="71"><i>071</i><span><strong>Donner un nom aux sauvegardes</strong><small>Afficher un alias lisible sans renommer le dossier dont dépendent les discussions.</small></span></label>
+<label><input type="checkbox" value="72"><i>072</i><span><strong>Rédiger une fiche modèle</strong><small>Consigner les données utilisées, les usages conseillés, les limites observées et les résultats des tests.</small></span></label>
+<label><input type="checkbox" value="73"><i>073</i><span><strong>Afficher la filiation des modèles</strong><small>Visualiser les reprises et les nouvelles phases sous forme d’arbre.</small></span></label>
+<label><input type="checkbox" value="74"><i>074</i><span><strong>Repérer la meilleure validation</strong><small>Mettre en évidence la sauvegarde complète qui obtient la plus faible perte sur une même validation.</small></span></label>
+<label><input type="checkbox" value="75"><i>075</i><span><strong>Vérifier l’intégrité des fichiers</strong><small>Contrôler les poids et les métadonnées avant chargement et identifier les fichiers manquants.</small></span></label>
+<label><input type="checkbox" value="76"><i>076</i><span><strong>Importer une sauvegarde externe</strong><small>Inspecter son format et sa compatibilité avant de la copier dans la bibliothèque.</small></span></label>
+<label><input type="checkbox" value="77"><i>077</i><span><strong>Exporter un modèle pour l’inférence</strong><small>Créer depuis l’interface une archive légère sans état d’optimiseur et préciser qu’elle ne permet pas une reprise complète.</small></span></label>
+<label><input type="checkbox" value="78"><i>078</i><span><strong>Protéger certaines sauvegardes</strong><small>Empêcher leur suppression lors d’un nettoyage tant qu’elles sont marquées comme protégées.</small></span></label>
+<label><input type="checkbox" value="79"><i>079</i><span><strong>Planifier le nettoyage du disque</strong><small>Prévisualiser les sauvegardes superflues, les discussions liées et l’espace récupérable avant confirmation.</small></span></label>
+<label><input type="checkbox" value="80"><i>080</i><span><strong>Choisir un modèle par outil</strong><small>Associer par exemple dialogue-fr à Discussion et documents à Générer, avec confirmation avant de changer de contexte.</small></span></label>
+</section>
+<section data-group="8"><h2><span>09</span>Évaluation et qualité</h2>
+<label><input type="checkbox" value="81"><i>081</i><span><strong>Créer ses propres scénarios de test</strong><small>Définir des demandes, des résultats attendus et un critère de réussite par cas.</small></span></label>
+<label><input type="checkbox" value="82"><i>082</i><span><strong>Évaluer des échanges sur plusieurs tours</strong><small>Rejouer une suite de questions pour vérifier si les réponses utilisent le contexte précédent.</small></span></label>
+<label><input type="checkbox" value="83"><i>083</i><span><strong>Noter une réponse depuis le chat</strong><small>Marquer un résultat correct, incomplet ou hors sujet et joindre une remarque locale.</small></span></label>
+<label><input type="checkbox" value="84"><i>084</i><span><strong>Transformer une erreur en test</strong><small>Convertir une réponse ratée en cas de régression après saisie de la correction attendue.</small></span></label>
+<label><input type="checkbox" value="85"><i>085</i><span><strong>Comparer les réponses à l’aveugle</strong><small>Masquer et mélanger les noms des deux modèles jusqu’au vote de l’utilisateur.</small></span></label>
+<label><input type="checkbox" value="86"><i>086</i><span><strong>Ventiler les résultats par catégorie</strong><small>Séparer les scores de dialogue, de génération et de correction avec le nombre d’exemples évalués.</small></span></label>
+<label><input type="checkbox" value="87"><i>087</i><span><strong>Repérer les régressions</strong><small>Lister les tâches réussies par une ancienne version et ratées par la nouvelle.</small></span></label>
+<label><input type="checkbox" value="88"><i>088</i><span><strong>Tester les variantes de formulation</strong><small>Regrouper les demandes avec accents, fautes ou reformulations et mesurer la stabilité des réponses.</small></span></label>
+<label><input type="checkbox" value="89"><i>089</i><span><strong>Réserver le jeu de test final</strong><small>Distinguer les essais de validation des évaluations finales et consigner chaque utilisation du jeu réservé.</small></span></label>
+<label><input type="checkbox" value="90"><i>090</i><span><strong>Générer un rapport reproductible</strong><small>Rassembler les empreintes des modèles, la version du moteur, les réglages, les scores et les échecs dans un rapport local.</small></span></label>
+</section>
+<section data-group="9"><h2><span>10</span>Interface, confidentialité et maintenance</h2>
+<label><input type="checkbox" value="91"><i>091</i><span><strong>Ajouter une palette de commandes</strong><small>Retrouver une action au clavier avec Ctrl + K, y compris les commandes peu visibles dans les panneaux.</small></span></label>
+<label><input type="checkbox" value="92"><i>092</i><span><strong>Créer un mode de lecture sans distractions</strong><small>Masquer les panneaux latéraux et élargir la conversation sans perdre la disposition précédente.</small></span></label>
+<label><input type="checkbox" value="93"><i>093</i><span><strong>Adapter la taille du texte</strong><small>Régler séparément le texte de l’interface et le code, avec aperçu avant validation.</small></span></label>
+<label><input type="checkbox" value="94"><i>094</i><span><strong>Proposer un thème à contraste élevé</strong><small>Distinguer les états par des symboles et des libellés en plus des couleurs.</small></span></label>
+<label><input type="checkbox" value="95"><i>095</i><span><strong>Tester l’affichage après une mise à jour</strong><small>Vérifier automatiquement les bordures, les boîtes de dialogue et les boutons de fenêtre à plusieurs niveaux de mise à l’échelle.</small></span></label>
+<label><input type="checkbox" value="96"><i>096</i><span><strong>Ouvrir une discussion temporaire</strong><small>Désactiver l’historique, les brouillons persistants et la corbeille pour un seul échange.</small></span></label>
+<label><input type="checkbox" value="97"><i>097</i><span><strong>Transmettre les demandes par l’entrée standard</strong><small>Éviter de placer le texte des conversations dans les arguments visibles du processus moteur.</small></span></label>
+<label><input type="checkbox" value="98"><i>098</i><span><strong>Chiffrer l’historique local</strong><small>Protéger les conversations enregistrées avec le compte Windows et expliquer les contraintes de récupération sur un autre PC.</small></span></label>
+<label><input type="checkbox" value="99"><i>099</i><span><strong>Préparer un diagnostic partageable</strong><small>Masquer les noms d’utilisateur et les chemins personnels, exclure les conversations et prévisualiser le rapport avant export.</small></span></label>
+<label><input type="checkbox" value="100"><i>100</i><span><strong>Vérifier les mises à jour à la demande</strong><small>Afficher les changements et contrôler la signature du paquet avant de proposer son installation.</small></span></label>
+</section>
+<footer>18 décembre 2026 · Les cases indiquent tes favoris. Ces propositions concernent l’application de bureau. Certaines demandent aussi une adaptation du moteur local. Aucun réentraînement de Mini n’est prévu dans cette liste.</footer>
+</main><script>
+const byId=id=>document.getElementById(id);
+const query=byId('query'),theme=byId('theme'),only=byId('only'),save=byId('save');
+const boxes=[...document.querySelectorAll('input[type=checkbox]')], sections=[...document.querySelectorAll('section')];
+const key='kitten-harness.ideas.101';
+let persistent=true;
+try{
+  const selected=new Set(JSON.parse(localStorage.getItem(key)||'[]'));
+  boxes.forEach(b=>b.checked=selected.has(b.value));
+}catch{persistent=false}
+const fold=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const selected=()=>boxes.filter(b=>b.checked);
+function refresh(){
+  const terms=fold(query.value).trim().split(/\s+/);
+  const favorites=only.getAttribute('aria-pressed')==='true';
+  let count=0;
+  sections.forEach(section=>{
+    const allowed=!theme.value||theme.value===section.dataset.group;
+    let visible=0;
+    for(const row of section.querySelectorAll('label')){
+      const text=fold([...row.querySelectorAll('i,strong,small')].map(e=>e.textContent).join(' '));
+      row.hidden=!allowed||(favorites&&!row.querySelector('input').checked)||!terms.every(t=>text.includes(t));
+      if(!row.hidden)visible++;
+    }
+    section.hidden=!visible;
+    count+=visible;
+  });
+  const n=selected().length;
+  save.disabled=!n;
+  byId('status').textContent=(count?count+' sur 100':'Aucun résultat')+' · '+n+' dans ma sélection · '+(persistent?'Enregistrement local':'Sélection temporaire, pense à exporter');
+}
+boxes.forEach(b=>b.onchange=()=>{
+  try{localStorage.setItem(key,JSON.stringify(selected().map(x=>x.value)));persistent=true}catch{persistent=false}
+  refresh();
+});
+only.onclick=()=>{only.setAttribute('aria-pressed',String(only.getAttribute('aria-pressed')!=='true'));refresh()};
+theme.onchange=query.oninput=refresh;
+save.onclick=()=>{
+  const text=selected().map(b=>'- [ ] **'+b.value+' · '+b.parentNode.querySelector('strong').textContent+'** — '+b.parentNode.querySelector('small').textContent).join('\n');
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob(['# Kitten Harness · Ma sélection\n\n'+text+'\n'],{type:'text/markdown;charset=utf-8'}));
+  a.download='kitten-ma-selection.md';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+};
+refresh();
+</script></body></html>

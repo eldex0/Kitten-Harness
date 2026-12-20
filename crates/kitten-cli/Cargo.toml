@@ -1,0 +1,31 @@
+[package]
+name = "kitten-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+burn.workspace = true
+clap.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+kitten-model.workspace = true
+kitten-tokenizer.workspace = true
+kitten-datasets.workspace = true
+kitten-training.workspace = true
+kitten-inference.workspace = true
+kitten-quantization.workspace = true
+kitten-context.workspace = true
+kitten-binary-analysis.workspace = true
+kitten-evaluation.workspace = true
+
+[[bin]]
+name = "kitten"
+path = "src/main.rs"
+
+[features]
+cuda = ["burn/cuda"]
+
+[dev-dependencies]
+tempfile = "3"

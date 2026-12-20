@@ -1,0 +1,47 @@
+KITTEN HARNESS    /    1.5.0
+Windows x64 • Application locale de KittenCode
+
+Premiers pas
+Pour changer la langue des menus et des commandes principales, ouvrez Paramètres puis Langue de l’interface. Le choix est conservé sur ce PC. Certains diagnostics restent en français.
+
+Ouvrez Kitten Harness dans le menu Démarrer après installation, ou extrayez le ZIP complet dans un dossier accessible en écriture et lancez Kitten Harness.exe. Gardez les deux exécutables et leurs dossiers ensemble. Kitten Mini est fourni et fonctionne sans compte. Cette version et son installateur ne sont pas signés.
+
+Mise à jour
+Fermez Kitten Harness et sauvegardez le dossier runs. Le MSI met à jour les versions 1.4.0, 1.3.0, 1.2.0, 1.1.0, 1.0.x et 0.1.0 Alpha installées pour le même compte. Pour la version portable, extrayez le ZIP dans un nouveau dossier et copiez-y vos fichiers personnels de runs sans écraser les démonstrations fournies.
+
+Nouveautés de la 1.3.0
+Dans Assistant, la réponse peut s’afficher progressivement. Interrompre conserve la demande. Consignes, Joindre un extrait, Citer et Copier vers un modèle aident à préparer le prochain envoi. Activez la conservation des brouillons dans Paramètres pour les retrouver après avoir fermé le Harness.
+
+Nouveautés de la 1.2.0
+Cliquez sur un exemple pour le copier dans la saisie ou sur Modifier pour créer une variante. La recherche inclut les messages. Les discussions supprimées restent dans runs/trash jusqu’à restauration ou suppression définitive dans Corbeille. Les variantes privées ne sont conservées qu’en mémoire dans la discussion en cours.
+
+Dans Entraîner l’IA, Aperçu du corpus affiche les dix premiers exemples. Vérifier le poste teste le moteur et le stockage avant le calcul. L’heure de fin est une estimation. Après trois validations sans amélioration, le Harness suggère un arrêt sans interrompre le calcul. Dans Modèles, Comparer soumet une même demande à deux sauvegardes locales. La disposition des panneaux et de la fenêtre est mémorisée à la fermeture.
+
+Connexions IA
+Démarrez Ollama ou le serveur de LM Studio pour utiliser un modèle tiers sur ce PC. Dans Connexions, cliquez sur Détecter les modèles locaux. Avec Ollama, vous pouvez aussi importer un fichier GGUF unique. Le modèle est copié dans le stockage local d’Ollama.
+
+Pour un modèle en ligne, choisissez GPT · OpenAI, GLM · Z.ai, DeepSeek, Gemini, OpenRouter ou Personnalisé. Renseignez la clé de ce fournisseur, puis listez ses modèles ou entrez l’identifiant exact. Enregistrer et utiliser ouvre l’Assistant avec ce modèle.
+Démarrez votre serveur Ollama ou LM Studio, ou choisissez une API compatible avec Chat Completions. Dans Connexions, vérifiez l’adresse, puis renseignez la clé si nécessaire. Tester et lister les modèles envoie la clé au serveur choisi, sans discussion. Choisissez un modèle ou indiquez son identifiant exact et cliquez sur Enregistrer et utiliser.
+
+Le Gestionnaire d’identifiants Windows conserve la clé. Le fichier runs/connections.json contient les profils sans les clés. Utilisez Retirer dans Connexions pour effacer un profil et sa clé, notamment avant une désinstallation. Une copie portable du même profil dans le même compte Windows peut partager cette clé.
+
+L’assistant envoie les demandes au serveur choisi. Le mode Discussion inclut jusqu’à six messages précédents de la même conversation. Les services externes peuvent conserver les données et facturer les appels. Un serveur local peut aussi les relayer. L’entraînement et l’évaluation restent locaux sur Mini.
+
+Assistant
+Commencez sur CPU. Écrivez « salut » avec dialogue-fr à 4 000 pas. Pour les exemples Rust, sélectionnez Modèles puis documents à 6 000 pas et Utiliser. Dans Générer, insérez l’exemple puis cliquez sur Envoyer. Le modèle propose une suite de code. Il ne modifie aucun fichier de projet.
+
+Ces deux variantes de Kitten Mini ont 106 816 paramètres chacune. Elles mémorisent surtout de courts exemples et peuvent produire des réponses incohérentes. Vérifiez le code. L’outil Évaluer demande rustc compatible Rust 2024 dans le PATH. CUDA est facultatif et nécessite un GPU NVIDIA compatible avec pilote, toolkit, en-têtes et NVRTC. Privilégiez le CPU en cas de problème.
+
+Discussions
+Ctrl + Entrée envoie la demande. Entrée seule ajoute une ligne. Pour retrouver une discussion, cherchez son titre ou son modèle dans Historique. Exporter (.txt) enregistre les messages de la discussion active dans le fichier de votre choix. Une copie exportée reste indépendante de l’historique.
+
+Entraîner l’IA
+Pour un premier essai, laissez le corpus demo.jsonl et les réglages par défaut. Les points orange indiquent la perte de validation. Utilisez Arrêter et sauvegarder avant de fermer. Reprendre prépare une nouvelle session. Les exemples sont décrits dans data/README.md. Utilisez uniquement des données que vous êtes autorisé à traiter.
+
+Données personnelles
+Les messages sont enregistrés en clair dans runs/history par défaut. Paramètres permet de désactiver les sauvegardes. Pour supprimer une discussion, ouvrez-la puis confirmez sa suppression depuis Historique. Les demandes destinées à Kitten Mini sont transmises au moteur par l’entrée standard du moteur. Ne saisissez pas de secrets dans les messages. Les réglages, modèles entraînés et fichiers de suivi restent sur le PC dans runs. Un corpus externe sélectionné peut laisser son chemin dans le dossier de sa session. Ne partagez pas votre dossier de travail.
+
+Désinstallation
+Fermez l’application et utilisez Applications installées dans Windows. Les fichiers personnels créés pendant l’utilisation sont conservés dans le dossier runs de l’installation. Sauvegardez-les avant toute suppression manuelle. Pour la version portable, gardez une copie de vos données puis retirez le dossier extrait.
+
+Les notices des dépendances sont regroupées dans Notices.txt. Les exemples fournis sont sous CC0-1.0.

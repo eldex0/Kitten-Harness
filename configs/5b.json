@@ -1,0 +1,9 @@
+{
+  "layers": 36,
+  "width": 3584,
+  "heads": 28,
+  "kv": 7,
+  "ff": 9728,
+  "vocab": 49152,
+  "context": 16384
+}

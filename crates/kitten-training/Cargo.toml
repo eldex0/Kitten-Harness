@@ -1,0 +1,16 @@
+[package]
+name = "kitten-training"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+kitten-model.workspace = true
+kitten-datasets.workspace = true
+kitten-tokenizer.workspace = true
+anyhow.workspace = true
+burn.workspace = true
+burn-store.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+

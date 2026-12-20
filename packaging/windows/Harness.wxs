@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+  <Product Id="*" Name="Kitten Harness $(var.Version)" Language="1036" Codepage="1252"
+           Version="$(var.Version)" Manufacturer="KittenCode" UpgradeCode="F4486466-8D5B-407D-B78A-FDE96BE5C679">
+    <Package InstallerVersion="500" Compressed="yes" InstallScope="perUser" InstallPrivileges="limited" Platform="x64" />
+    <MajorUpgrade Schedule="afterInstallInitialize" AllowSameVersionUpgrades="yes" DowngradeErrorMessage="Une version plus récente est déjà installée." />
+    <MediaTemplate EmbedCab="yes" CompressionLevel="high"/>
+    <Icon Id="Kitten.ico" SourceFile="crates\kitten-harness\assets\kitten-harness.ico"/>
+    <Property Id="ARPPRODUCTICON" Value="Kitten.ico"/>
+    <Property Id="ARPNOMODIFY" Value="1"/>
+    <SetProperty Id="ARPINSTALLLOCATION" Value="[INSTALLFOLDER]" After="CostFinalize" Sequence="execute" />
+    <Property Id="DefaultUIFont" Value="Normal"/>
+    <Directory Id="TARGETDIR" Name="SourceDir">
+      <Directory Id="LocalAppDataFolder">
+        <Directory Id="Programs" Name="Programs">
+          <Directory Id="INSTALLFOLDER" Name="Kitten Harness">
+            <Directory Id="Configs" Name="configs"/>
+            <Directory Id="Data" Name="data"/>
+            <Directory Id="Runs" Name="runs">
+              <Directory Id="FR" Name="dialogue-fr">
+                <Directory Id="French" Name="step-004000"/>
+              </Directory>
+              <Directory Id="Rust" Name="documents">
+                <Directory Id="Code" Name="step-006000"/>
+              </Directory>
+            </Directory>
+          </Directory>
+        </Directory>
+      </Directory>
+      <Directory Id="ProgramMenuFolder">
+        <Component Id="StartMenu" Guid="85C2D335-FF96-4135-BB61-B87D27BB6BFB" Win64="yes">
+          <Condition>NOT NOSHORTCUT</Condition>
+          <Shortcut Id="Launch" Name="Kitten Harness" WorkingDirectory="INSTALLFOLDER" Target="[INSTALLFOLDER]Kitten Harness.exe" Icon="Kitten.ico"/>
+          <RegistryValue Root="HKCU" Key="Software\KittenCode\Harness" Name="Shortcut" Type="integer" Value="1" KeyPath="yes"/>
+        </Component>
+      </Directory>
+    </Directory>
+    <Feature Id="Complete" Title="Kitten Harness" Level="1">
+      <ComponentGroupRef Id="Payload"/>
+      <ComponentRef Id="StartMenu"/>
+    </Feature>
+    <UI>
+      <TextStyle Id="Normal" FaceName="Segoe UI" Size="9"/>
+      <TextStyle Id="Title" FaceName="Segoe UI" Size="15" Bold="yes" Red="74" Green="40" Blue="125"/>
+      <Dialog Id="Welcome" Width="375" Height="218" Title="Kitten Harness">
+        <Control Id="Heading" Type="Text" X="20" Y="14" Width="330" Height="28" Text="{\Title}Kitten Harness   /   $(var.Version)"/>
+        <Control Id="Info" Type="Text" X="20" Y="55" Width="331" Height="47" Text="Installez pour votre compte le moteur local, les deux modèles de démonstration et les exemples. Un raccourci sera ajouté au menu Démarrer."/>
+        <Control Id="Path" Type="Text" X="20" Y="108" Width="330" Height="38" Text="[INSTALLFOLDER]"/>
+        <Control Id="Rule" Type="Line" X="0" Y="165" Width="375" Height="1"/>
+        <Control Id="Continue" Type="PushButton" X="187" Y="180" Width="76" Height="23" Default="yes" Text="Installer"><Publish Event="EndDialog" Value="Return">1</Publish></Control>
+        <Control Id="Cancel" Type="PushButton" X="275" Y="180" Width="76" Height="23" Cancel="yes" Text="Annuler"><Publish Event="EndDialog" Value="Exit">1</Publish></Control>
+      </Dialog>
+      <Dialog Id="Progress" Width="375" Height="140" Modeless="yes" Title="Kitten Harness">
+        <Control Id="Heading" Type="Text" X="20" Y="20" Width="330" Height="28" Text="{\Title}Kitten Harness"/>
+        <Control Id="Info" Type="Text" TabSkip="no" X="20" Y="55" Width="330" Height="25" Text="Opération en cours…"/>
+        <Control Id="Bar" Type="ProgressBar" X="20" Y="89" Width="330" Height="14" ProgressBlocks="yes"><Subscribe Event="SetProgress" Attribute="Progress"/></Control>
+      </Dialog>
+      <Dialog Id="Finished" Width="375" Height="155" Title="Kitten Harness">
+        <Control Id="Heading" Type="Text" X="20" Y="14" Width="330" Height="28" Text="{\Title}Kitten Harness est installé"/>
+        <Control Id="Info" Type="Text" X="20" Y="52" Width="330" Height="45" Text="Ouvrez Kitten Harness depuis le menu Démarrer. Pour votre premier essai, écrivez « salut » dans Assistant."/>
+        <Control Id="Done" Type="PushButton" X="275" Y="115" Width="76" Height="23" Default="yes" Cancel="yes" Text="Terminer"><Publish Event="EndDialog" Value="Return">1</Publish></Control>
+      </Dialog>
+    </UI>
+    <InstallUISequence>
+      <Show Dialog="Welcome" After="CostFinalize">NOT Installed AND NOT REMOVE</Show>
+      <Show Dialog="Progress" Before="ExecuteAction">1</Show>
+      <Show Dialog="Finished" OnExit="success">NOT Installed AND NOT REMOVE</Show>
+    </InstallUISequence>
+  </Product>
+</Wix>
